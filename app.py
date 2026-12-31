@@ -38,7 +38,7 @@ INDEX_TMP_DIR = DATA_DIR / "faiss_index_tmp"
 META_PATH = DATA_DIR / "kb_metadata.json"
 
 EMBEDDING_MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-GROQ_MODEL_NAME = "llama-3.3-70b-versatile"
+GROQ_MODEL_NAME = "openai/gpt-oss-120b"
 CHUNK_SIZE = 1000
 CHUNK_OVERLAP = 200
 TOP_K_CHUNKS = 5
